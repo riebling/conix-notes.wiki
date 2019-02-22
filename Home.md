@@ -2,6 +2,9 @@
 concepts appear in Upper Case and may appear in the Terminology Appendix at the end
 
 ## Notes 
+* HoloToolkit-Unity: https://github.com/Microsoft/HoloToolkit-Unity.git 
+* Unity for AR has a "World Anchor" menu item. Supports multiple anchors. Coded in C#
+* Scanning a room using Unity AR creates a "Room Model" variable mesh
 * Unity supports uploading projects to the cloud for collaboration. Maybe we can utilize this feature to synchronize World Model* updates
 
 * If there is only 1 camera to look at the world, it can take 2 pictures to get a 'stereo' view of the world. Would it take 3 pictures to get a more 3D view? ARENA uses numerous cameras!
