@@ -2,6 +2,8 @@
 concepts appear in Upper Case and may appear in the Terminology Appendix at the end
 
 ## Notes 
+* TOOL requirement: Visual Studio 2015 with Update 3+ installed, and be sure you’ve checked off “Tools and Windows 10 SDK” during the install. You can go back and run the Visual Studio installer again to select these options, of course—just run the Update 3 (or higher if applicable) installer again
+
 * HoloToolkit-Unity: https://github.com/Microsoft/HoloToolkit-Unity.git 
 * Unity for AR has a "World Anchor" menu item. Supports multiple anchors. Coded in C#
 * Scanning a room using Unity AR creates a "Room Model" variable mesh
